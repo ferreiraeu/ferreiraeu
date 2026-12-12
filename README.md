@@ -6,9 +6,9 @@ Sou estudante de **Desenvolvimento Front-end** e estou aprendendo na prática, c
 
 ### 🎓 Formação
 
-- **MBA em Ciência de Dados e Big Data Analytics** (pós-graduação)
-- **Técnico/a em Gestão de Informação e Ciência dos Dados**, Nível 5 (Portugal)
-- **Programador/a de Informática (S3-tipo C)**, Nível 4 (Portugal), em fase de conclusão
+- **MBA em Ciência de Dados e Big Data Analytics** (pós-graduação).
+- **Técnico/a em Gestão de Informação e Ciência dos Dados**, Nível 5 em fase de conclusão.
+- **Programador/a de Informática**, Nível 4 (Portugal), em fase de conclusão.
 
 ---
 
