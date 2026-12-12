@@ -1,0 +1,26 @@
+### Oi, eu sou Rogério 👋
+
+Sou estudante de **Desenvolvimento Front-end** e estou aprendendo na prática, com projetos pequenos e cursos.
+
+---
+
+### 🚀 Tecnologias que estou aprendendo
+
+<p>
+  <img alt="HTML" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img alt="CSS" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img alt="JavaScript" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
+  <img alt="Git" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+</p>
+
+---
+
+### 📌 Projetos
+
+- [**curso-claude**](https://github.com/ferreiraeu/curso-claude): exercícios do curso de Claude Code, com páginas HTML de frutas e legumes.
+
+---
+
+### 🔗 Onde me encontrar
+
+- GitHub: [github.com/ferreiraeu](https://github.com/ferreiraeu)
